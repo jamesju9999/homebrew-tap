@@ -2,28 +2,28 @@
 class AitermHost < Formula
   desc "Headless host that shares a shell to AITerm for AI-driven remote control"
   homepage "https://github.com/jamesju9999/AITERM"
-  version "0.2.2"
+  version "0.2.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.2/aiterm-host-0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "4a7e813cfec51a803a09935fcc337b73ff37a60c1f91d382aa3f7ae952a25050"
+      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.3/aiterm-host-0.2.3-aarch64-apple-darwin.tar.gz"
+      sha256 "13db77483d0249995cab3fac31d93e4c7c4557e1985e4d9932a4d00a27e9d75c"
     end
     on_intel do
-      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.2/aiterm-host-0.2.2-x86_64-apple-darwin.tar.gz"
-      sha256 "e52e3538b79d277b85ad690b61fbf0ba7235d0d1181bc589e22b57f275d58af8"
+      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.3/aiterm-host-0.2.3-x86_64-apple-darwin.tar.gz"
+      sha256 "bb0512c22db41e204a87e01de9a69477b9dd4297527ebf9420998d75c580d052"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.2/aiterm-host-0.2.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "24ce0cc619614d1357ddbe206376ff34744680469adcc9c3b52fceaba80f05e4"
+      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.3/aiterm-host-0.2.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6daaed108b7c5a783667f0e17085de4686602d97c47876708822f5b17be09437"
     end
     on_intel do
-      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.2/aiterm-host-0.2.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "69f66c0b7fd9b91f6510d3f34c75ce44346e6920283533fa5f2848ad07ae3164"
+      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.3/aiterm-host-0.2.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4ed056fb879329d10baf748bde25cf95d8dad5d1875259f4cb62e7ff28737675"
     end
   end
 
