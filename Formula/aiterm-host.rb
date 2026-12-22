@@ -2,28 +2,28 @@
 class AitermHost < Formula
   desc "Headless host that shares a shell to AITerm for AI-driven remote control"
   homepage "https://github.com/jamesju9999/AITERM"
-  version "0.2.3"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.3/aiterm-host-0.2.3-aarch64-apple-darwin.tar.gz"
-      sha256 "13db77483d0249995cab3fac31d93e4c7c4557e1985e4d9932a4d00a27e9d75c"
+      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.3.0/aiterm-host-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "cb129f9dc8fe6ceafc4516f1046c73ec038b9af7bddae8238f5158ea34658fe0"
     end
     on_intel do
-      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.3/aiterm-host-0.2.3-x86_64-apple-darwin.tar.gz"
-      sha256 "bb0512c22db41e204a87e01de9a69477b9dd4297527ebf9420998d75c580d052"
+      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.3.0/aiterm-host-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ccac7d9ff50827dc4712dfea2a566dc5a8b16435cdcd99d4d58fd4c05e3f8341"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.3/aiterm-host-0.2.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6daaed108b7c5a783667f0e17085de4686602d97c47876708822f5b17be09437"
+      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.3.0/aiterm-host-0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "15dc994dbf50ece93afddbb3dd356d511bce9ded328410ebdc00adbf34a2f797"
     end
     on_intel do
-      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.2.3/aiterm-host-0.2.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4ed056fb879329d10baf748bde25cf95d8dad5d1875259f4cb62e7ff28737675"
+      url "https://github.com/jamesju9999/AITERM/releases/download/host-v0.3.0/aiterm-host-0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "81427d6ced807136a0a8a9cf69e17c32e574f7ce737de866751fcf19fd244dcb"
     end
   end
 
